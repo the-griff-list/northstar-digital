@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" role="img" aria-labelledby="t d">
+<title id="t">Northstar Digital</title><desc id="d">Industrial compass-star mark and Northstar Digital wordmark.</desc>
+<rect width="520" height="110" rx="8" fill="#17191b"/>
+<g transform="translate(52 55)" fill="none" stroke="#d28a32" stroke-width="5" stroke-linejoin="round">
+<path d="M0 -39 L10 -10 L39 0 L10 10 L0 39 L-10 10 L-39 0 L-10 -10 Z"/>
+<path d="M0 -22 L0 22 M-22 0 L22 0" stroke="#f2f0ea" stroke-width="2"/>
+<circle r="5" fill="#d28a32" stroke="none"/>
+</g>
+<text x="112" y="52" fill="#f2f0ea" font-family="Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="1">NORTHSTAR</text>
+<text x="115" y="80" fill="#9aa3a8" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="5">DIGITAL</text>
+</svg>
